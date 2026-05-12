@@ -1,0 +1,25 @@
+<mxfile host="app.diagrams.net">
+  <diagram name="Page-1" id="h0jIuLu3InToYZV6Vp7L">
+    <mxGraphModel dx="964" dy="542" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="850" pageHeight="1100" math="0" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="ot3sSjiLAFiB9NEP9hBu-1" parent="1" style="whiteSpace=wrap;html=1;aspect=fixed;" value="" vertex="1">
+          <mxGeometry height="520" width="520" x="160" y="20" as="geometry" />
+        </mxCell>
+        <mxCell id="ot3sSjiLAFiB9NEP9hBu-2" parent="1" style="rounded=1;whiteSpace=wrap;html=1;" value="Astro Weight Calculator" vertex="1">
+          <mxGeometry height="50" width="300" x="275" y="100" as="geometry" />
+        </mxCell>
+        <mxCell id="ot3sSjiLAFiB9NEP9hBu-3" parent="1" style="rounded=1;whiteSpace=wrap;html=1;" value="Enter your weight:" vertex="1">
+          <mxGeometry height="30" width="205" x="323" y="190" as="geometry" />
+        </mxCell>
+        <mxCell id="ot3sSjiLAFiB9NEP9hBu-4" parent="1" style="rounded=1;whiteSpace=wrap;html=1;" value="Select a Planet:" vertex="1">
+          <mxGeometry height="30" width="205" x="323" y="240" as="geometry" />
+        </mxCell>
+        <mxCell id="ot3sSjiLAFiB9NEP9hBu-5" parent="1" style="rounded=1;whiteSpace=wrap;html=1;" value="Calculate" vertex="1">
+          <mxGeometry height="30" width="205" x="323" y="330" as="geometry" />
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>
